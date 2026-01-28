@@ -1,0 +1,99 @@
+$primary-color: #d4a574;
+$text-dark: #742e10;
+$text-light: #666;
+$bg-light: #fef9f3;
+$white: white;
+$shadow-light: rgba(0, 0, 0, 0.1);
+
+.servicos {
+  background-color: $white;
+  padding: 2rem;
+  border-radius: 10px;
+  margin-bottom: 3rem;
+  box-shadow: 0 4px 6px $shadow-light;
+  animation: fadeIn 0.8s ease 0.4s backwards;
+
+  @media (max-width: 768px) {
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+  }
+
+  @media (max-width: 480px) {
+    padding: 1rem;
+    margin-bottom: 1.5rem;
+  }
+
+  h2 {
+    font-size: 2rem;
+    color: $text-dark;
+    text-align: center;
+    margin-bottom: 2rem;
+
+    @media (max-width: 768px) {
+      font-size: 1.5rem;
+      margin-bottom: 1.5rem;
+    }
+
+    @media (max-width: 480px) {
+      font-size: 1.3rem;
+    }
+  }
+}
+
+.servicos-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+
+  @media (max-width: 768px) {
+    gap: 1.5rem;
+  }
+
+  @media (max-width: 480px) {
+    gap: 1rem;
+    grid-template-columns: 1fr;
+  }
+}
+
+.servico-item {
+  padding: 1.5rem;
+  border-left: 4px solid $primary-color;
+  background-color: $bg-light;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+
+  &:hover {
+    transform: translateX(5px);
+    box-shadow: 0 4px 8px $shadow-light;
+  }
+
+  h3 {
+    color: $primary-color;
+    margin-bottom: 0.5rem;
+    font-size: 1.1rem;
+
+    @media (max-width: 480px) {
+      font-size: 1rem;
+    }
+  }
+
+  p {
+    color: $text-light;
+    line-height: 1.6;
+
+    @media (max-width: 480px) {
+      font-size: 0.9rem;
+    }
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
